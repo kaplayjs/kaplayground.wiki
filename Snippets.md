@@ -1,6 +1,6 @@
 KAPLAYGROUND provides some snippets for your usage, them are prefixed with `k-`
 
-- `k-object`: An object `add()` in a constant
+- `k-obj`: An object `add()` in a constant
 - `k-init`: `kaplay()` function with also a `loadBean()`, great for starting.
 - `k-add`: A raw add() statement.
 - `k-arrows`: Four `onKeyPress()` arrow handlers.
