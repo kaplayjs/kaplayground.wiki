@@ -1,7 +1,14 @@
-Scripts in KAPLAYGROUND are merged when your project is on dev/production. 
+All your files inside the project are merged on execution. This provide some advantages like import all automatically. But you have to be aware that the order of the files determines how high they will be within the execution.
 
-## Execution order (or Merging order)
+## Execution order
 
-- kaplay.js - The KAPLAY configuration is what runs first
-- Scenes - All KAPLAY scenes are loaded in the order selected by the user
-- main.js - Now you should put your intial `go()` and stuff like that
+- `kaplay.js` - The KAPLAY configuration and initialization
+- `assets.js` - Assets loaded
+- `scenes/` - Scenes are executed from top to bottom
+- `main.js` - The main file where all is avaible, you can use now your initial `go`, use the assets, etc
+
+## Modifying the order
+
+You can modify the order of files inside folders (i.e: **Scenes**). To modify the order of files, there's up & down arrows on every file inside a folder:
+
+![image](https://github.com/user-attachments/assets/3e9b301f-4632-4c4f-baa5-20f82676911e)
