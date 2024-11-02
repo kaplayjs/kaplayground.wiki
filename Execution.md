@@ -4,6 +4,8 @@ All your files inside the project are merged on execution. This provide some adv
 
 - `kaplay.js` - The KAPLAY configuration and initialization
 - `assets.js` - Assets loaded
+- `utils/` - Utils are executed from top to bottom. They are mean to be used on scenes and objects then.
+- `objects/` - Game objects are executed from top to bottom. They are mean to be used on scenes
 - `scenes/` - Scenes are executed from top to bottom
 - `main.js` - The main file where all is avaible, you can use now your initial `go`, use the assets, etc
 
